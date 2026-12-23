@@ -1,6 +1,6 @@
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=&weight=600&size=27&pause=1000&color=42C920&random=false&width=580&lines=console.log('Ciao!+Seja+bem-vindo!!'))
 
-Me chamo **Mario Burali**, Desenvolvedor Full Stack com experiência profissional desde 2024 em aplicações web e mobile.
+Me chamo **Mario Burali**, Desenvolvedor Full Stack com experiência profissional em aplicações web e mobile desde 2024.
 
 Atuo com aplicações em produção desde 2024, trabalhando no desenvolvimento e evolução contínua de funcionalidades, integrações com APIs, regras de negócio, correção de bugs, melhorias de performance e manutenção de produtos digitais.
 
